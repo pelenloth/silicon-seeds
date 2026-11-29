@@ -57,3 +57,14 @@ Architecture source of truth: `README.md` (repo root).
 
 Note: `docs/` is gitignored (local reference notes only, not in repo).
 `docs/superpowers/` pipeline specs/plans stay tracked as work record.
+
+# Issues & Backlog
+
+GitHub Issues in this repository (`pelenloth/silicon-seeds`) is the sole issue and backlog tracker. Do not use Linear or create Linear tickets. Manage issues via `gh issue`.
+
+- **Linking PRs to issues:** Reference tracked GitHub issues in the PR description using `Closes #<n>` (auto-closes on merge) or `Refs #<n>` (related/partial work).
+- **Backlog items in PRs and on merge:** Deferred review findings and follow-up backlog items may be listed under `## Backlog` in the PR description for review visibility, and **must** also be created as GitHub Issues immediately upon merge (or earlier when opening the PR). Never leave actionable backlog items solely inside a merged PR description.
+  - Apply the `backlog` label plus a category label (`bug`, `enhancement`, or `documentation`).
+  - Include concrete `file:line` references, a clear scope/fix summary, and a link to the originating PR.
+  - Check existing open GitHub issues first to avoid creating duplicates.
+- **Backlog hygiene:** When a PR fixes, supersedes, or deprecates an open backlog issue, close it via `Closes #<n>` in the PR body or `gh issue close` with a brief reference to the resolving PR or commit.
